@@ -193,6 +193,22 @@ label textarea{min-height:110px;resize:vertical}
 .inforow a{color:#fff;text-decoration:none;font-weight:600;word-break:break-all}
 .inforow a:hover{color:var(--pink2)}
 
+/* Feedback */
+.feedback-band{display:grid;grid-template-columns:1.25fr .75fr;gap:30px;align-items:center;background:radial-gradient(120% 160% at 100% 0%,rgba(255,31,122,.20) 0%,rgba(255,31,122,0) 55%),var(--card);border:1px solid rgba(255,31,122,.45);border-radius:var(--radius);padding:32px}
+.feedback-band .stars{display:flex;gap:3px;margin-bottom:14px}
+.feedback-band .stars svg{width:22px;height:22px;fill:var(--pink)}
+.feedback-band h2{font-size:clamp(1.55rem,3.6vw,2.15rem);margin:0 0 10px;font-weight:900;letter-spacing:-.01em}
+.feedback-band h2 em{font-style:normal;color:var(--pink)}
+.feedback-band p{color:var(--muted);margin:0;font-size:1.02rem;max-width:560px}
+.feedback-points{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px;padding:0;list-style:none}
+.feedback-points li{border:1px solid var(--line);background:var(--bg2);color:#d9d9e2;border-radius:99px;padding:7px 13px;font-size:.86rem;font-weight:700}
+.feedback-cta{text-align:left}
+.feedback-cta .btn{width:100%;padding:15px 24px;font-size:1.02rem}
+.feedback-cta small{display:block;color:var(--faint);font-size:.86rem;margin-top:11px;line-height:1.5}
+@media(max-width:760px){
+  .feedback-band{grid-template-columns:1fr;gap:22px;padding:26px 22px}
+}
+
 /* Rechtliches */
 .legal{background:var(--bg2);border:1px solid var(--line);border-radius:var(--radius);padding:26px 28px;max-width:860px}
 .legal h3{margin:22px 0 7px;font-size:1.02rem}
@@ -667,6 +683,32 @@ footer{margin-top:76px;border-top:1px solid var(--line);background:var(--bg2);pa
     </div>
   </div></section>
 
+  <!-- FEEDBACK -->
+  <section id="feedback"><div class="wrap">
+    <div class="feedback-band">
+      <div>
+        <div class="stars" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg>
+        </div>
+        <h2>Dein <em>Feedback</em> zählt</h2>
+        <p>Du hast Technik bei LaserLight gemietet oder warst Gast an einem Event von Psy Trance Revolution? Sag uns kurz, wie es war – ehrliches Feedback hilft uns, Miete, Technik und Events noch besser zu machen.</p>
+        <ul class="feedback-points">
+          <li>Bewertung mit 1–5 Sternen</li>
+          <li>Dauert ca. 1 Minute</li>
+          <li>Name &amp; E-Mail optional</li>
+        </ul>
+      </div>
+      <div class="feedback-cta">
+        <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfMMXu7DTnUL1LrgRC4-T1oYSafhJlhO5ZSDytu_I9KK8fpPA/viewform" target="_blank" rel="noopener">Feedback geben →</a>
+        <small>Das Formular «Feedback – Psy Trance Revolution &amp; LaserLight» öffnet sich in einem neuen Tab (Google Formulare).</small>
+      </div>
+    </div>
+  </div></section>
+
   <!-- RECHTLICHES -->
   <section id="rechtliches"><div class="wrap">
     <div class="sec-head">
@@ -742,6 +784,7 @@ footer{margin-top:76px;border-top:1px solid var(--line);background:var(--bg2);pa
           <li><a href="#ueber-uns">Über uns</a></li>
           <li><a href="#faq">FAQ</a></li>
           <li><a href="#kontakt">Kontakt</a></li>
+          <li><a href="#feedback">Feedback geben</a></li>
         </ul>
       </div>
       <div>
@@ -764,6 +807,7 @@ footer{margin-top:76px;border-top:1px solid var(--line);background:var(--bg2);pa
           <li><a href="mailto:Laserlighteventtechnik@gmail.com">Laserlighteventtechnik@gmail.com</a></li>
           <li><a href="https://www.instagram.com/laserlighteventtechnik/" target="_blank" rel="noopener">Instagram @laserlighteventtechnik</a></li>
           <li><a href="https://www.facebook.com/LaserLightEventtechik/" target="_blank" rel="noopener">Facebook LaserLight Event-Technik</a></li>
+          <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSfMMXu7DTnUL1LrgRC4-T1oYSafhJlhO5ZSDytu_I9KK8fpPA/viewform" target="_blank" rel="noopener">Feedback geben</a></li>
         </ul>
         <p>Chileweg 8, 8905 Islisberg<br>Mo–Fr 09:00–17:00 Uhr</p>
       </div>
